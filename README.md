@@ -31,4 +31,4 @@ Master's student at BIU
 ---
 ### Links
 
-[Tidy3D Referal Link]("https://tidy3d.simulation.cloud/signup?ref=https%3A%2F%2Ftidy3d-api.simulation.cloud&referralCode=fpCdknCK")
+[Tidy3D Referal Link](https://tidy3d.simulation.cloud/signup?ref=https%3A%2F%2Ftidy3d-api.simulation.cloud&referralCode=fpCdknCK)
