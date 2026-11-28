@@ -1,6 +1,6 @@
 # Yoav Yosif-Or
 
-**Quantum Photonics Researcher** · Quantum optics · Photonic quantum computing · Integrated photonics 
+**Quantum Photonics Researcher** · Quantum optics · Photonic quantum computing · Integrated photonics · Metamaterials 
 
 Master's student at BIU
 
