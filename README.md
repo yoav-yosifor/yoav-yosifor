@@ -17,7 +17,7 @@ Master's student at BIU
 **Quantum & Photonics**
 
 ![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=flat&logo=qiskit&logoColor=white)
-[Join Tidy3D](https://tidy3d.simulation.cloud/signup?ref=https%3A%2F%2Ftidy3d-api.simulation.cloud&referralCode=fpCdknCK)
+[![Tidy3D](https://img.shields.io/badge/Tidy3D-00643C?style=flat)](https://tidy3d.simulation.cloud/signup?ref=https%3A%2F%2Ftidy3d-api.simulation.cloud&referralCode=fpCdknCK)
 
 **Workflow**
 
