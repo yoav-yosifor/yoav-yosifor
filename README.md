@@ -4,7 +4,7 @@
 
 Master's student at BIU
 
-🔗 [ORCID](https://orcid.org/0009-0008-0321-6049)  ✉️ yoav.yosif-or@biu.ac.il
+✉️ yoav.yosif-or@biu.ac.il
 
 ---
 ### Tools & Technologies
