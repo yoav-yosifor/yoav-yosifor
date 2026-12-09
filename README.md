@@ -29,9 +29,3 @@ Master's student at BIU
 ![NixOS](https://img.shields.io/badge/NixOS-5277C3?style=flat&logo=nixos&logoColor=white)
 ![COSMIC](https://img.shields.io/badge/COSMIC-FFC107?style=flat&logo=system76&logoColor=black)
 
----
-### Links
-
-[Tidy3D Referral Link][tidy3d]
-
-[tidy3d]: https://tidy3d.simulation.cloud/signup?ref=https%3A%2F%2Ftidy3d-api.simulation.cloud&referralCode=fpCdknCK
